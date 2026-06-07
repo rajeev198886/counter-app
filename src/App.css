@@ -1,0 +1,119 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  min-block-size:100vh;
+  background:linear-gradient(
+    135deg,
+    #0f172a,
+    #1e1b4b,
+    #312e81
+  );
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  block-size:100vh;
+}
+
+.counter-card{
+  inline-size:400px;
+  padding:40px;
+  text-align:center;
+
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(12px);
+
+  border-radius:20px;
+
+  box-shadow:
+  0 8px 25px rgba(0,0,0,0.4);
+}
+
+.counter-card h1{
+  color:white;
+  margin-block-end:20px;
+}
+.counter-card h2{
+  color:#38bdf8;
+  margin-block-end:25px;
+}
+
+.count-circle{
+  inline-size:150px;
+  block-size:150px;
+
+  margin:auto;
+
+  border-radius:50%;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:50px;
+  font-weight:bold;
+
+  color:white;
+
+  background:linear-gradient(
+    135deg,
+    #06b6d4,
+    #3b82f6
+  );
+
+  /* use logical property for better writing-mode support */
+  margin-block-end:30px;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+}
+
+button{
+  border:none;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.increment{
+  inline-size:70px;
+  block-size:50px;
+
+  background:#10b981;
+  color:white;
+
+  border-radius:10px;
+  font-size:24px;
+}
+
+.decrement{
+  inline-size:70px;
+  block-size:50px;
+  background:#ef4444;
+  color:white;
+
+  border-radius:10px;
+  font-size:24px;
+}
+
+.reset{
+  padding:0 20px;
+
+  background:#f59e0b;
+  color:white;
+
+  border-radius:10px;
+}
+
+button:hover{
+  transform:scale(1.1);
+}
